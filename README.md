@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Shivam Bhansali, a third-year student pursuing Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at VIT Vellore. I have a strong interest in learning and gaining hands-on experience by working on AI/ML projects, as this helps me develop new skills and deepen my understanding of the field.
+I am Shivam Bhansali, a 4th year student pursuing Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at VIT Vellore. I have a strong interest in learning and gaining hands-on experience by working on AI/ML projects, as this helps me develop new skills and deepen my understanding of the field.
 
 I am enthusiastic about collaborating on innovative projects and connecting with new people to exchange ideas and knowledge. I have experience in front-end development, database management, Figma for UI/UX design, and Python, along with several libraries commonly used in machine learning workflows.
 
